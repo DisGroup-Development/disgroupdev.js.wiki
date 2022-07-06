@@ -1,0 +1,1 @@
+[Home](https://github.com/DisGroup-Development/disgroupdev.js/wiki) | [Docs](https://disgroupdev.js.org) | © Copyright 2022 - DisGroup Development

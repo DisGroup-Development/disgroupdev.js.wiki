@@ -11,7 +11,7 @@ A powerful 🔥 [NodeJS](https://nodejs.org) library for all data and managers o
 
 ---
 
-## 📄 Documentation
+## 📄 | Documentation
 The documentation of `disgroupdev.js` can be found [here](https://disgroupdev.js.org).
 
 ---
